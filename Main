@@ -1,0 +1,11 @@
+https://oauth.bunq.com/auth?response_type=code
+&client_id=1cc540b6e7a4fa3a862620d0751771500ed453b0bef89cd60e36b7db6260f813
+&redirect_uri=https://www.bunq.com
+&state=594f5548-6dfb-4b02-8620-08e03a9469e6
+https://www.bunq.com/?code=7d272be434a75933f40c13d56aef6c31496005b653074f7d6ac57029d9995d30
+&state=594f5548-6dfb-4b02-8620-08e03a9469e6
+https://api.oauth.bunq.com/v1/token?grant_type=authorization_code
+&code=7d272be434a75933f40c13d56aef6c31496005b653074f7d6ac57029d9995d30
+&redirect_uri=https://www.bunq.com/
+&client_id=1cc540b6e7a4fa3a862620d0751771500ed453b0bef89cd60e36b7db6260f813
+&client_secret=184f969765f6f74f53bf563ae3e9f891aec9179157601d25221d57f2f1151fd5
